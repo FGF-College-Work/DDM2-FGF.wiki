@@ -59,7 +59,5 @@ Criada em 1995
 ### Referências:
 
 ![](https://dz13w8afd47il.cloudfront.net/sites/default/files/imagecache/featured_book_block/5785cov_.jpg)
-
 ![](https://covers.oreillystatic.com/images/0636920085270/cat.gif)
-
 ![](https://http2.mlstatic.com/D_Q_NP_861769-MLB27979474376_082018-Q.jpg)
